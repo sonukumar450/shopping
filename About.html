@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+        integrity="sha384-dpuaG1suU0eT09tx5plTaGMLBsfDLzUCCUXOY2j/LSvXYuG6Bqs43ALlhIqAJVRb" crossorigin="anonymous">
+
+    <title>Fashique</title>
+</head>
+
+<body class="bg-dark">
+    <nav class="navbar navbar-expand-lg  navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="/">Fashique</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="/">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="order online.html">Order Online</a>
+              </li>
+    
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="manu.html" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Manu
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="manu.html">Jeans</a></li>
+                  <li><a class="dropdown-item" href="manu.html">Shirt</a></li>
+                  <li><a class="dropdown-item" href="manu.html">T-Shirt</a></li>
+                  <li><a class="dropdown-item" href="manu.html">Lower</a></li>
+                  <li><a class="dropdown-item" href="manu.html">Blazers</a></li>
+                  <li><a class="dropdown-item" href="manu.html">Jacket</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+    
+              <li class="nav-item dropdown">
+              <li class="nav-item">
+                <a class="nav-link" href="About.html">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="jeans.html">Jeans</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="shirt.html">Shirt</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit"> Search</button>
+            </form>
+          </div>
+          <div class="mx-2">
+            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#LoginModal">Login</button>
+            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#SingUpModal">SignUp</button>
+    
+          </div>
+    
+        </div>
+    
+        </div>
+      </nav>
+
+
+    <!-- LoginModal -->
+    <div class="modal fade" id="LoginModal" tabindex="-1" aria-labelledby="LoginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="ExampleModalLabel">Login To Fashique</h1>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="margin-right" .form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- SignUpModal -->
+    <div class="modal fade" id="SingUpModal" tabindex="-1" aria-labelledby="SingUpModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="SingUpModalLabel">Get an Fashique Account</h1>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="margin-right" .form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header data-bs-theme="dark">
+        <div class="text-bg-dark collapse show" id="navbarHeader">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8 col-md-7 py-4">
+                        <h4>AboutUs</h4>
+                        <p class="text-body-secondary">Welcome to <i><b>Fashique</b></i>,Fashique is a
+                            groundbreaking
+                            fashion brand that seamlessly merges contemporary design with timeless elegance. Rooted
+                            in
+                            the belief that fashion should be both innovative and enduring, Fashique offers a
+                            curated
+                            collection of clothing that speaks to the modern individual's desire for sophistication
+                            and
+                            sustainability.</p>
+                    </div>
+                    <div class="col-sm-4 offset-md-1 py-4 ">
+                        <h4 style="white-space: pre;"> Contact Us</h4>
+                        <ul class="list-unstyled">
+                            <li class="text-white">Uttar Pradesh,</li>
+                            <li class="text-white">Meerut, modipram</li>
+                            <li class="text-white">near Shobhit University</li>
+                            <li class="text-white">250110</li>
+                            <li class="text-white">E-mail us- <i>Fashique@gmail.com</i></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="navbar navbar-dark bg-dark shadow-sm">
+            <div class="container">
+                <a href="#" class="navbar-brand d-flex align-items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor"
+                        stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" class="me-2"
+                        viewBox="0 0 24 24">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z">
+                        </path>
+                        <circle cx="12" cy="13" r="4"></circle>
+                    </svg>
+                    <strong>-Fashique</strong>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader"
+                    aria-controls="navbarHeader" aria-expanded="true" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div class="navbar navbar-secondary bg-secondary shadow-sm">
+        <div class="my-4" style="width: 50%; margin: 0 auto;">
+            <h1>let's know about ! <i>Fashique</i></h1>
+            <p>Welcome to Fashique, where fashion transcends trends to embody a fusion of timeless sophistication
+                and
+                modern innovation. At the heart of Fashique lies a commitment to exceptional quality, sustainable
+                practices, and a unique design philosophy that bridges the gap between classic elegance and
+                contemporary
+                style. Our collections are thoughtfully curated to offer versatile pieces that make a statement,
+                whether
+                you're stepping into a high-profile event or enjoying a casual day out.
+            </p>
+        </div>
+
+        <div style="width: 80%; margin: 0 auto;" class="my-5">
+            <div class="row featurette d-flex justify-content-center align-items-center">
+                <div class="col-md-7">
+                    <h2 class="featurette-heading fw-normal lh-1">1. <b>Shirt.</b>. <span
+                            class="text-body-secondary"></span>
+                        wel come fashique traditional shop.</span></h2>
+                    <p class="lead">Welcome to Hungry Heaven, where delicious moments have been created since 2020!
+                        Nestled in the
+                        heart of Bihar, our restaurant is more than just a place to dine; it's a destination for
+                        food
+                        lovers seeking
+                        a heavenly experience. We are committed to serving fresh, wholesome, and mouth-watering
+                        dishes
+                        that
+                        celebrate the rich flavors of our culinary heritage.
+
+                        From our welcoming atmosphere to our carefully curated menu, every detail is crafted with
+                        love
+                        and passion.
+                        Join us at Hungry Heaven, where every bite is a step closer to paradise!</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="aboutshirt.jpg" width="500" height="500" alt=""
+                        class="rounded-circle border border-white">
+                </div>
+            </div>
+            <hr>
+            <div class="row featurette d-flex justify-content-center align-items-center">
+                <div class="col-md-7 order-md-2">
+                    <h2 class="featurette-heading fw-normal lh-1">2. <b>The fashique Table. </b> <span
+                            class="text-body-secondary">See for yourself.</span></h2>
+                    <p class="lead">wel come Fashique Table, we invite you to explore a realm where fashion meets
+                        artistry. Fashique is more than a label; it’s a celebration of style that harmonizes
+                        timeless
+                        elegance with contemporary innovation. Each piece we present is a testament to meticulous
+                        craftsmanship and a dedication to sustainable practices, designed for the modern individual
+                        who
+                        values both sophistication and responsibility.
+
+                        Join us at The Fashique At Fashique, we blend timeless elegance with contemporary trends to
+                        create fashion that’s both chic and sustainable.!
+                    </p>
+                </div>
+                <div class="col-md-5 order-md-1">
+                    <img src="abouttable.jpg" width="400" height="400" alt="">
+                </div>
+            </div>
+            <hr>
+            <div class="row featurette d-flex justify-content-center align-items-center">
+                <div class="col-md-7">
+                    <h2 class="featurette-heading fw-normal lh-1">3. <b>Fashique Root. </b> <span
+                            class="text-body-secondary">Fashique
+                            up your day</span></h2>
+                    <p class="lead">Welcome to Fashique Root, a vibrant culinary destination in the heart of Delhi,
+                        where
+                        flavors
+                        come alive! Since opening our doors in 2017, we have passionately crafted dishes that
+                        celebrate
+                        the rich and
+                        diverse tapestry of Indian cuisine. Located in the bustling streets of Delhi, our
+                        shop.
+                        offers a lovely
+                        and inviting atmosphere, perfect for Fashique lovers seeking an authentic yet innovative
+                        experience.</p>
+                </div>
+                <div class="col-md-5">
+                    <img src="about.root.jpg" width="500" height="500" alt=""
+                        class="rounded-circle border border-white">
+                </div>
+            </div>
+
+            <!-- footer -->
+
+            <div class="container my-4">
+                <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+                    <p class="col-md-4 mb-0 text-body-secondary">F© 2024 Fashique, Inc. All rights reserved</p>
+
+                    <a href="/"
+                        class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                        <svg class="bi me-2" width="40" height="32">
+                            <use xlink:href="#bootstrap"></use>
+                        </svg>
+                    </a>
+
+                    <ul class="nav col-md-4 justify-content-end">
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">AboutUs</a></li>
+                    </ul>
+                </footer>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Optional JavaScript; choose one of the two! -->
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+    -->
+</body>
+
+</html>
